@@ -1,4 +1,4 @@
-# MovieFlix Mateus
+# MovieFlix Mateus Tavares D. de Araújo
 
 Projeto final da disciplina, baseado em Spring Boot, Docker, Nginx, PostgreSQL, CI/CD e arquitetura de dados.
 
